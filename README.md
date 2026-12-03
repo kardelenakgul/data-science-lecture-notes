@@ -1,10 +1,11 @@
-# 📊 Veri Bilimi ve Analitiği Ders Notları
+# 📊 Data Science & Analytics Lecture Notes
 
-Bu depo, lisans eğitimim boyunca tuttuğum teknik ders notlarını, uygulama kodlarını ve özet çalışma rehberlerini düzenli bir bilgi bankası olarak arşivlemek amacıyla oluşturulmuştur.
+Structured undergraduate lecture notes, practical code examples, and study guides for Data Science & Analytics.  
+*(Note: Lecture notes and explanations are written in Turkish.)*
 
 ---
 
-## 📂 Dersler ve İçerikler
+## 📂 Courses & Contents
 
 ### 📈 Veri Görselleştirme (R)
 | Dönem | Konu | İçerik | Dosya |
@@ -12,13 +13,19 @@ Bu depo, lisans eğitimim boyunca tuttuğum teknik ders notlarını, uygulama ko
 | **Vize Öncesi** | Base R ve Lattice Grafikleri | Matris/Data Frame, `plot`, `hist`, `density`, `barplot`, `pie`, `boxplot`, `lattice` (`bwplot`, `xyplot`, `histogram`) | [Notları İncele](./veri-gorsellestirme/vize-oncesi/r-temel-grafikler-ve-lattice.md) |
 | **Final Öncesi** | *Yakında eklenecek...* | - | - |
 
+### 🔍 Veri Analitiği (Python / pandas)
+| Hafta | Konu | İçerik | Dosya |
+| :---: | :--- | :--- | :--- |
+| **01** | İş Probleminden Analitik Tabloya | Soru türleri, ABT, oranlar, zaman disiplini ve veri sızıntısı | [Notları İncele](./veri-analitigi/vize-oncesi/01-is-probleminden-analitik-tabloya.md) |
+| **02** | Verinin Kaynağı ve Yapısı | İşlemsel tanım, veri sözlüğü, gözlem birimi, veri yapıları, tidy data, seçim yanlılığı | [Notları İncele](./veri-analitigi/vize-oncesi/02-verinin-kaynagi-ve-yapisi.md) |
+| **03** | Veri Kalitesi Raporu | Gizli eksikler, kardinalite, ortalama/medyan, Tukey sınırları, standart hata | [Notları İncele](./veri-analitigi/vize-oncesi/03-veri-kalitesi-raporu.md) |
+| **04** | Süreç, Bölme ve Veri Sızıntısı | Eğitim-test ayrımı, çapraz doğrulama, bölme yöntemleri, sızıntı türleri, sınıf dengesizliği | [Notları İncele](./veri-analitigi/vize-oncesi/04-surec-bolme-ve-veri-sizintisi.md) |
+| **05** | Eksik Veri Yönetimi | Yapısal/rastgele/NMAR eksiklik, tam vaka analizi, doldurma ve varyans etkisi, gösterge sütunu | [Notları İncele](./veri-analitigi/vize-oncesi/05-eksik-veri-yonetimi.md) |
+| **06** | Sayısal Değişken Dönüşümleri | Min-maks, z-skor, Box-Cox ailesi, uç değer kırpma, Öklid uzaklığı ve altın kural | [Notları İncele](./veri-analitigi/vize-oncesi/06-sayisal-degisken-donusumleri.md) |
+
 ---
 
-## 🛠️ Kullanılan Araçlar ve Diller
-- **R & RStudio** (Base R, `lattice`)
-- **Markdown** (Dokümantasyon)
-
----
-
-## 📌 Not
-Notlar dönem boyunca yeni konular ve dersler eklendikçe düzenli olarak güncellenmektedir.
+## 🛠️ Tools & Languages
+- **Python:** `pandas`, `numpy`, `matplotlib`
+- **R & RStudio:** Base R, `lattice`
+- **Documentation:** Markdown & LaTeX
