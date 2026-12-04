@@ -33,6 +33,11 @@ Structured undergraduate lecture notes, practical code examples, and study guide
 | :---: | :--- | :--- | :--- |
 | **06** | Yığınlar (Stacks) ve Kuyruklar (Queues) | LIFO/FIFO, Linter uygulaması, `collections.deque` vs `list.pop(0)` performans testi, Call Stack | [Notebook'u İncele](./veri-yapilari-ve-algoritmalar/Hafta6.ipynb) |
 
+### 📚 Mesleki İngilizce
+| İçerik | Açıklama | Dosya |
+| :--- | :--- | :--- |
+| **Akademik ve Teknik Sözlük** | İstatistik/veri bilimi terimleri, akademik fiiller, bağlaçlar ve edat kalıpları | [Sözlüğü İncele](./mesleki-ingilizce/akademik-ve-teknik-ingilizce-sozlugu.md) |
+
 ---
 
 ## 🛠️ Tools & Languages
