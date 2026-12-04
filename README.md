@@ -7,6 +7,11 @@ Structured undergraduate lecture notes, practical code examples, and study guide
 
 ## 📂 Courses & Contents
 
+### 🧠 Veri Bilimi ve Analitiğine Giriş
+| Kapsam | Konu | İçerik | Dosya |
+| :--- | :--- | :--- | :--- |
+| **Bölüm 1–4** | Temel Kavramlar, ML ve İş Akışı | POTA, DIKW, AI/ML/DL/DS, Bias-Varyans, CRISP-DM, MLOps, Veri Yapıları ve Büyük Veri (3V) | [Notları İncele](./veri-bilimine-giris/vba-temel-kavramlar-ve-is-akisi.md) |
+
 ### 📈 Veri Görselleştirme (R)
 | Dönem | Konu | İçerik | Dosya |
 | :--- | :--- | :--- | :--- |
@@ -21,11 +26,4 @@ Structured undergraduate lecture notes, practical code examples, and study guide
 | **03** | Veri Kalitesi Raporu | Gizli eksikler, kardinalite, ortalama/medyan, Tukey sınırları, standart hata | [Notları İncele](./veri-analitigi/vize-oncesi/03-veri-kalitesi-raporu.md) |
 | **04** | Süreç, Bölme ve Veri Sızıntısı | Eğitim-test ayrımı, çapraz doğrulama, bölme yöntemleri, sızıntı türleri, sınıf dengesizliği | [Notları İncele](./veri-analitigi/vize-oncesi/04-surec-bolme-ve-veri-sizintisi.md) |
 | **05** | Eksik Veri Yönetimi | Yapısal/rastgele/NMAR eksiklik, tam vaka analizi, doldurma ve varyans etkisi, gösterge sütunu | [Notları İncele](./veri-analitigi/vize-oncesi/05-eksik-veri-yonetimi.md) |
-| **06** | Sayısal Değişken Dönüşümleri | Min-maks, z-skor, Box-Cox ailesi, uç değer kırpma, Öklid uzaklığı ve altın kural | [Notları İncele](./veri-analitigi/vize-oncesi/06-sayisal-degisken-donusumleri.md) |
-
----
-
-## 🛠️ Tools & Languages
-- **Python:** `pandas`, `numpy`, `matplotlib`
-- **R & RStudio:** Base R, `lattice`
-- **Documentation:** Markdown & LaTeX
+| **06** | Sayısal Değişken Dönüşümleri | Min-maks, z-skor, Box-Cox ailesi, uç değer kırpma, Öklid uzaklığı ve altın kural | [Notları İncele](./veri-analit
