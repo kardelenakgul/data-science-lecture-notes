@@ -26,4 +26,16 @@ Structured undergraduate lecture notes, practical code examples, and study guide
 | **03** | Veri Kalitesi Raporu | Gizli eksikler, kardinalite, ortalama/medyan, Tukey sınırları, standart hata | [Notları İncele](./veri-analitigi/vize-oncesi/03-veri-kalitesi-raporu.md) |
 | **04** | Süreç, Bölme ve Veri Sızıntısı | Eğitim-test ayrımı, çapraz doğrulama, bölme yöntemleri, sızıntı türleri, sınıf dengesizliği | [Notları İncele](./veri-analitigi/vize-oncesi/04-surec-bolme-ve-veri-sizintisi.md) |
 | **05** | Eksik Veri Yönetimi | Yapısal/rastgele/NMAR eksiklik, tam vaka analizi, doldurma ve varyans etkisi, gösterge sütunu | [Notları İncele](./veri-analitigi/vize-oncesi/05-eksik-veri-yonetimi.md) |
-| **06** | Sayısal Değişken Dönüşümleri | Min-maks, z-skor, Box-Cox ailesi, uç değer kırpma, Öklid uzaklığı ve altın kural | [Notları İncele](./veri-analit
+| **06** | Sayısal Değişken Dönüşümleri | Min-maks, z-skor, Box-Cox ailesi, uç değer kırpma, Öklid uzaklığı ve altın kural | [Notları İncele](./veri-analitigi/vize-oncesi/06-sayisal-degisken-donusumleri.md) |
+
+### 🧩 Veri Yapıları ve Algoritmalar (Python)
+| Hafta | Konu | İçerik | Dosya |
+| :---: | :--- | :--- | :--- |
+| **06** | Yığınlar (Stacks) ve Kuyruklar (Queues) | LIFO/FIFO, Linter uygulaması, `collections.deque` vs `list.pop(0)` performans testi, Call Stack | [Notebook'u İncele](./veri-yapilari-ve-algoritmalar/Hafta6.ipynb) |
+
+---
+
+## 🛠️ Tools & Languages
+- **Python:** `pandas`, `numpy`, `matplotlib`, `collections`
+- **R & RStudio:** Base R, `lattice`
+- **Formats:** Markdown, LaTeX, Jupyter Notebook (`.ipynb`)
